@@ -21,6 +21,7 @@
   <tr>
     <td width="50%" valign="top">
       <h3>🏦 Angkara Bank (ANKR)</h3>
+      <p><em>Angkara fibonacci ledger (AFL)</em></p>
       <p><em>Stablecoin Berpatokan Fiat & Infrastruktur Pembayaran</em></p>
       <p>Platform finansial yang dirancang untuk transaksi digital yang mulus, pengelolaan likuiditas, serta integrasi <em>payment gateway</em>.</p>
       <ul>
@@ -31,7 +32,7 @@
     </td>
     <td width="50%" valign="top">
       <h3>🌌 Rania Aurora (RAIN)</h3>
-      <p><em>Protokol Blockchain Topologi Heksagonal</em></p>
+      <p><em>Hexagonal RAIN (HEX-R)</em></p>
       <p>Ledger terdesentralisasi berbasis riset dan rekayasa dari prinsip dasar untuk perutean deterministik, manajemen kunci mandiri, dan konsensus node.</p>
       <ul>
         <li><strong>Topologi Ledger Heksagonal:</strong> Arsitektur jaringan dan propagasi blok kustom (<code>RAIN-HEX-MAINNET</code>).</li>
