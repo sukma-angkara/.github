@@ -1,10 +1,10 @@
 <div align="center">
   <h1>PT Sukma Angkara Teknologi</h1>
-  <p><strong>Infrastruktur Keuangan Digital & Protokol Ledger Terdesentralisasi</strong></p>
+  <p><strong>Infrastruktur Keuangan Digital &amp; Protokol Ledger Terdesentralisasi</strong></p>
 
   <p>
     <a href="https://angkarabank.com"><img src="https://img.shields.io/badge/Angkara_Bank-Fintech_%26_Stablecoin-0A66C2?style=for-the-badge" alt="Angkara Bank"/></a>
-    <a href="#-rania-aurora-rain"><img src="https://img.shields.io/badge/Rania_Aurora-Hexagonal_Blockchain-10B981?style=for-the-badge" alt="Rania Aurora"/></a>
+    <a href="https://raniaaurora.github.io/rain/aaaaaaaa.html"><img src="https://img.shields.io/badge/Rania_Aurora-Hexagonal_Blockchain-10B981?style=for-the-badge" alt="Rania Aurora"/></a>
   </p>
 </div>
 
@@ -15,14 +15,14 @@
 
 ---
 
-### 🚀 Ekosistem & Platform Utama
+### 🚀 Ekosistem &amp; Platform Utama
 
 <table>
   <tr>
     <td width="50%" valign="top">
       <h3>🏦 Angkara Bank (ANKR)</h3>
       <p><em>Angkara fibonacci ledger (AFL)</em></p>
-      <p><em>Stablecoin Berpatokan Fiat & Infrastruktur Pembayaran</em></p>
+      <p><em>Stablecoin Berpatokan Fiat &amp; Infrastruktur Pembayaran</em></p>
       <p>Platform finansial yang dirancang untuk transaksi digital yang mulus, pengelolaan likuiditas, serta integrasi <em>payment gateway</em>.</p>
       <ul>
         <li><strong>Arsitektur Aset Stabil:</strong> Ekosistem koin stabil (<code>ANKR</code>) dengan skema biaya dinamis.</li>
@@ -32,6 +32,7 @@
     </td>
     <td width="50%" valign="top">
       <h3>🌌 Rania Aurora (RAIN)</h3>
+      <p><a href="https://raniaaurora.github.io/rain/aaaaaaaa.html">https://raniaaurora.github.io/rain/aaaaaaaa.html</a></p>
       <p><em>Hexagonal RAIN (HEX-R)</em></p>
       <p>Ledger terdesentralisasi berbasis riset dan rekayasa dari prinsip dasar untuk perutean deterministik, manajemen kunci mandiri, dan konsensus node.</p>
       <ul>
@@ -46,16 +47,16 @@
 ---
 
 ### 🛠️ Stack Teknologi
-* **Backend & Sistem Inti:** Python, Django, Gunicorn, REST API
-* **Kriptografi & Web3:** Jaringan P2P Kustom, ECDSA (`SECP256k1`), SHA-256 / RIPEMD-160
-* **Basis Data & Infrastruktur:** MongoDB, SQLite, Nginx, Linux Server, Cloudflare
+- **Backend &amp; Sistem Inti:** Python, Django, Gunicorn, REST API
+- **Kriptografi &amp; Web3:** Jaringan P2P Kustom, ECDSA (`SECP256k1`), SHA-256 / RIPEMD-160
+- **Basis Data &amp; Infrastruktur:** MongoDB, SQLite, Nginx, Linux Server, Cloudflare
 
 ---
 
 ### 📫 Kontak Resmi
-* **Email:** [sukmaangkaraa@gmail.com](mailto:sukmaangkaraa@gmail.com)
-* **TikTok:** [@pt_s.a.t](https://tiktok.com/@pt_s.a.t)
-* **Lokasi:** Indonesia
+- **Email:** [sukmaangkaraa@gmail.com](mailto:sukmaangkaraa@gmail.com)
+- **TikTok:** [@pt_s.a.t](https://tiktok.com/@pt_s.a.t)
+- **Lokasi:** Indonesia
 
 ---
 <div align="center">
